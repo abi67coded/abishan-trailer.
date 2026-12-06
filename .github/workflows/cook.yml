@@ -19,7 +19,7 @@ jobs:
         run: npm install
 
       - name: Render Trailer
-        run: npx remotion render index.ts Trailer final-movie.mp4
+        run: npx remotion render index.ts Trailer final-movie.mp4 --concurrency=2 --pixel-format=yuv420p
 
       - name: Upload Finished Video
         uses: actions/upload-artifact@v4
